@@ -1,0 +1,8 @@
+.dart_tool/
+.packages
+build/
+.serverpod/
+doc/api/
+config/passwords.yaml
+config/firebase_service_account_key.json
+**/sp_*.db*

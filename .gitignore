@@ -1,0 +1,33 @@
+# Dart and Flutter generated files
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE and local agent settings
+.idea/
+*.iml
+.vscode/mcp.json
+.agents/
+.appstudio/
+.config/
+
+# Flutter generated platform files
+**/ephemeral/
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+**/GeneratedPluginRegistrant.*
+
+# Local machine configuration
+**/local.properties
+
+# Serverpod local files and secrets
+.serverpod/
+**/config/passwords.yaml
+**/config/firebase_service_account_key.json
+.scloud/
+
+# Temporary files
+*.log
